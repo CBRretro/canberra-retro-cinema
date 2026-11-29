@@ -1,21 +1,11 @@
 {
-  "updated_at": "2026-11-29T01:25:58.730067+00:00",
+  "updated_at": "2026-11-29T07:27:43.686766+00:00",
   "sessions": [
     {
       "film_id": "the-godfather-4k-re-release",
       "title": "The Godfather (4K Re-release)",
       "year": 1972,
       "cinema": "Dendy Canberra",
-      "start": "2026-11-29T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "strangers-on-a-train",
-      "title": "Strangers on a Train",
-      "year": 1951,
-      "cinema": "Palace Electric Cinema Canberra",
       "start": "2026-11-29T00:00:00",
       "description": "",
       "ticket_url": "",
@@ -906,7 +896,7 @@
     {
       "cinema": "Palace Electric Cinema Canberra",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "cinema": "Limelight Tuggeranong",
