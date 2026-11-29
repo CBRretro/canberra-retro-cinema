@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-11-29T07:27:43.686766+00:00",
+  "updated_at": "2026-11-29T13:14:09.902964+00:00",
   "sessions": [
-    {
-      "film_id": "the-godfather-4k-re-release",
-      "title": "The Godfather (4K Re-release)",
-      "year": 1972,
-      "cinema": "Dendy Canberra",
-      "start": "2026-11-29T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "sunrise-a-song-of-two-humans",
       "title": "Sunrise: A Song of Two Humans",
@@ -886,7 +876,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 24
+      "count": 23
     },
     {
       "cinema": "NFSA Arc Cinema",
