@@ -1,24 +1,14 @@
 {
-  "updated_at": "2026-11-28T19:06:00.282132+00:00",
+  "updated_at": "2026-11-29T01:25:58.730067+00:00",
   "sessions": [
     {
-      "film_id": "fargo",
-      "title": "Fargo",
-      "year": 1996,
-      "cinema": "ANU Film Group",
-      "start": "2026-11-28T17:00:00",
-      "description": "In a desperate attempt to get himself out of a financial jam, mild-mannered Minnesota car salesman Jerry Lundegaard (William H. Macy) hires a pair of criminal lowlifes (Peter Stormare, Steve Buscemi) to kidnap his wife and demand a ransom from her wealthy father. Or at least that’s the plan – but it’s not long before their inept bungling leaves three people dead. Soon, heavily pregnant local police chief Marge Gunderson (Frances McDormand) begins diligently investigating the murders, as Jerry hopelessly attempts to cover his tracks. Released in 1996, this quirky and hilarious crime comedy quickly became the Coen Brothers’ biggest hit to date. It went on to win two Oscars, including McDormand’s first Best Actress trophy, and has even recently spawned an acclaimed TV spin-off series set in the same continuity. So, is this macabre indie classic worth revisiting again on the big screen for i",
-      "ticket_url": "https://www.anufg.org.au/filminfo/20261128.html",
-      "poster_url": "https://www.anufg.org.au/uploads/film/poster/5683/9f9c34cda8aefa44129a7477bf184146.jpg"
-    },
-    {
-      "film_id": "koyaanisqatsi",
-      "title": "Koyaanisqatsi",
-      "year": 1982,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-11-28T19:00:00",
+      "film_id": "the-godfather-4k-re-release",
+      "title": "The Godfather (4K Re-release)",
+      "year": 1972,
+      "cinema": "Dendy Canberra",
+      "start": "2026-11-29T00:00:00",
       "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/koyaanisqatsi-4716",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -906,7 +896,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 23
+      "count": 24
     },
     {
       "cinema": "NFSA Arc Cinema",
@@ -931,7 +921,7 @@
     {
       "cinema": "ANU Film Group",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "programme_url": "https://www.anufg.org.au/programme",
       "film_pages_checked": 58,
       "detail": ""
@@ -939,7 +929,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 51,
+      "count": 50,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
