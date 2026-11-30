@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-11-29T19:06:38.702508+00:00",
+  "updated_at": "2026-11-30T01:33:08.795929+00:00",
   "sessions": [
-    {
-      "film_id": "sunrise-a-song-of-two-humans",
-      "title": "Sunrise: A Song of Two Humans",
-      "year": 1927,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-11-29T14:00:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/sunrise-a-song-of-two-humans-4717",
-      "poster_url": ""
-    },
     {
       "film_id": "crash-1996",
       "title": "Crash (1996)",
@@ -909,7 +899,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 50,
+      "count": 49,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
