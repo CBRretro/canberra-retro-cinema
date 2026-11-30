@@ -5,24 +5,6 @@
   "status": "PROVISIONAL TEST DATA — verify against the live NFSA event pages before treating as authoritative",
   "sessions": [
     {
-      "title": "Apocalypse Now: The Final Cut",
-      "year": 1979,
-      "start": "2026-11-27T19:00:00",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/apocalypse-now-the-final-cut-4715"
-    },
-    {
-      "title": "Koyaanisqatsi",
-      "year": 1982,
-      "start": "2026-11-28T19:00:00",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/koyaanisqatsi-4716"
-    },
-    {
-      "title": "Sunrise: A Song of Two Humans",
-      "year": 1927,
-      "start": "2026-11-29T14:00:00",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/sunrise-a-song-of-two-humans-4717"
-    },
-    {
       "title": "The Adventures of Priscilla, Queen of the Desert",
       "year": 1994,
       "start": "2026-12-03T19:00:00",
