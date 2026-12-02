@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-02T08:41:56.963019+00:00",
+  "updated_at": "2026-12-02T20:08:46.773294+00:00",
   "sessions": [
-    {
-      "film_id": "8",
-      "title": "8½",
-      "year": 1963,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-02T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "breakfast-at-tiffany-s",
       "title": "Breakfast at Tiffany's",
@@ -115,16 +105,6 @@
       "film_id": "die-hard",
       "title": "Die Hard",
       "year": 1988,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-06T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "8",
-      "title": "8½",
-      "year": 1963,
       "cinema": "Dendy Canberra",
       "start": "2026-12-06T00:00:00",
       "description": "",
@@ -876,7 +856,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 25
+      "count": 23
     },
     {
       "cinema": "NFSA Arc Cinema",
