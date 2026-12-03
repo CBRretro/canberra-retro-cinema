@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:29:04.301786+00:00",
+  "updated_at": "2026-12-03T20:09:18.520356+00:00",
   "sessions": [
     {
       "film_id": "the-adventures-of-priscilla-queen-of-the-desert",
@@ -42,16 +42,6 @@
       "poster_url": ""
     },
     {
-      "film_id": "breakfast-at-tiffany-s",
-      "title": "Breakfast at Tiffany's",
-      "year": 1961,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-05T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
       "film_id": "the-polar-express",
       "title": "The Polar Express",
       "year": 2004,
@@ -69,16 +59,6 @@
       "start": "2026-12-06T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/the-color-of-pomegranates-4765",
-      "poster_url": ""
-    },
-    {
-      "film_id": "breakfast-at-tiffany-s",
-      "title": "Breakfast at Tiffany's",
-      "year": 1961,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-07T00:00:00",
-      "description": "",
-      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -796,7 +776,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 16
+      "count": 14
     },
     {
       "cinema": "NFSA Arc Cinema",
