@@ -1,30 +1,10 @@
 {
-  "updated_at": "2026-12-03T02:36:02.663086+00:00",
+  "updated_at": "2026-12-03T08:46:34.499326+00:00",
   "sessions": [
     {
       "film_id": "breakfast-at-tiffany-s",
       "title": "Breakfast at Tiffany's",
       "year": 1961,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-03T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "die-hard",
-      "title": "Die Hard",
-      "year": 1988,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-03T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "the-princess-bride",
-      "title": "The Princess Bride",
-      "year": 1987,
       "cinema": "Dendy Canberra",
       "start": "2026-12-03T00:00:00",
       "description": "",
@@ -82,16 +62,6 @@
       "poster_url": ""
     },
     {
-      "film_id": "die-hard",
-      "title": "Die Hard",
-      "year": 1988,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-05T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
       "film_id": "the-polar-express",
       "title": "The Polar Express",
       "year": 2004,
@@ -99,16 +69,6 @@
       "start": "2026-12-05T00:00:00",
       "description": "",
       "ticket_url": "https://limelightcinemas.com.au/film/the-polar-express-2/",
-      "poster_url": ""
-    },
-    {
-      "film_id": "die-hard",
-      "title": "Die Hard",
-      "year": 1988,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-06T00:00:00",
-      "description": "",
-      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -132,31 +92,11 @@
       "poster_url": ""
     },
     {
-      "film_id": "die-hard",
-      "title": "Die Hard",
-      "year": 1988,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-07T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
       "film_id": "ferngully-the-last-rainforest",
       "title": "FernGully: The Last Rainforest",
       "year": 1992,
       "cinema": "Palace Electric Cinema Canberra",
       "start": "2026-12-07T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "die-hard",
-      "title": "Die Hard",
-      "year": 1988,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-08T00:00:00",
       "description": "",
       "ticket_url": "",
       "poster_url": ""
@@ -256,6 +196,16 @@
       "title": "Pan's Labyrinth",
       "year": 2006,
       "cinema": "Dendy Canberra",
+      "start": "2026-12-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "bff26-the-italian-job",
+      "title": "BFF26 The Italian Job",
+      "year": null,
+      "cinema": "Palace Electric Cinema Canberra",
       "start": "2026-12-12T00:00:00",
       "description": "",
       "ticket_url": "",
@@ -856,7 +806,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 23
+      "count": 17
     },
     {
       "cinema": "NFSA Arc Cinema",
@@ -866,7 +816,7 @@
     {
       "cinema": "Palace Electric Cinema Canberra",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "cinema": "Limelight Tuggeranong",
