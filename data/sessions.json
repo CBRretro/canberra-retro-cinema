@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-03T08:46:34.499326+00:00",
+  "updated_at": "2026-12-03T14:29:04.301786+00:00",
   "sessions": [
-    {
-      "film_id": "breakfast-at-tiffany-s",
-      "title": "Breakfast at Tiffany's",
-      "year": 1961,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-03T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "the-adventures-of-priscilla-queen-of-the-desert",
       "title": "The Adventures of Priscilla, Queen of the Desert",
@@ -806,7 +796,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 17
+      "count": 16
     },
     {
       "cinema": "NFSA Arc Cinema",
