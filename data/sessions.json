@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-03T20:09:18.520356+00:00",
+  "updated_at": "2026-12-04T02:32:25.947526+00:00",
   "sessions": [
-    {
-      "film_id": "the-adventures-of-priscilla-queen-of-the-desert",
-      "title": "The Adventures of Priscilla, Queen of the Desert",
-      "year": 1994,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-12-03T19:00:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/the-adventures-of-priscilla-queen-of-the-desert-4762",
-      "poster_url": ""
-    },
     {
       "film_id": "the-witch",
       "title": "The Witch",
@@ -809,7 +799,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 49,
+      "count": 48,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
