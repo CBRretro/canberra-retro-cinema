@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-04T07:39:47.613536+00:00",
+  "updated_at": "2026-12-04T13:35:13.941955+00:00",
   "sessions": [
-    {
-      "film_id": "the-witch",
-      "title": "The Witch",
-      "year": 2015,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-04T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "pretty-in-pink",
       "title": "Pretty in Pink",
@@ -33,7 +23,7 @@
     },
     {
       "film_id": "the-polar-express",
-      "title": "The Polar Express",
+      "title": "THE POLAR EXPRESS",
       "year": 2004,
       "cinema": "Limelight Tuggeranong",
       "start": "2026-12-05T00:00:00",
@@ -766,7 +756,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 14
+      "count": 13
     },
     {
       "cinema": "NFSA Arc Cinema",
