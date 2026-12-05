@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-05T01:01:46.291644+00:00",
+  "updated_at": "2026-12-05T15:40:47.146552+00:00",
   "sessions": [
-    {
-      "film_id": "the-polar-express",
-      "title": "THE POLAR EXPRESS",
-      "year": 2004,
-      "cinema": "Limelight Tuggeranong",
-      "start": "2026-12-05T00:00:00",
-      "description": "",
-      "ticket_url": "https://limelightcinemas.com.au/film/the-polar-express-2/",
-      "poster_url": ""
-    },
     {
       "film_id": "the-color-of-pomegranates",
       "title": "The Color of Pomegranates",
@@ -751,7 +741,7 @@
     {
       "cinema": "Limelight Tuggeranong",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "programme_urls": [
         "https://limelightcinemas.com.au/movies/now-showing/",
         "https://limelightcinemas.com.au/movies/coming-soon/"
