@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-04T13:35:13.941955+00:00",
+  "updated_at": "2026-12-05T01:01:46.291644+00:00",
   "sessions": [
-    {
-      "film_id": "pretty-in-pink",
-      "title": "Pretty in Pink",
-      "year": 1986,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-12-04T19:00:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/pretty-in-pink-4763",
-      "poster_url": ""
-    },
-    {
-      "film_id": "arrival",
-      "title": "Arrival",
-      "year": 2016,
-      "cinema": "Stromlo Outdoor Cinema",
-      "start": "2026-12-04T19:30:00",
-      "description": "",
-      "ticket_url": "https://rsaa.anu.edu.au/news-events/events/stromlo-outdoor-cinema-2026",
-      "poster_url": ""
-    },
     {
       "film_id": "the-polar-express",
       "title": "THE POLAR EXPRESS",
@@ -789,13 +769,13 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 48,
+      "count": 47,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
       "cinema": "Stromlo Outdoor Cinema",
       "status": "fixed one-off import",
-      "count": 4,
+      "count": 3,
       "detail": "Static programme; deliberately not refreshed from the source website"
     }
   ]
