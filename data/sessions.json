@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-06T20:33:27.078018+00:00",
+  "updated_at": "2026-12-07T03:56:08.773308+00:00",
   "sessions": [
-    {
-      "film_id": "the-color-of-pomegranates",
-      "title": "The Color of Pomegranates",
-      "year": 1969,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-12-06T13:30:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/the-color-of-pomegranates-4765",
-      "poster_url": ""
-    },
-    {
-      "film_id": "ferngully-the-last-rainforest",
-      "title": "FernGully: The Last Rainforest",
-      "year": 1992,
-      "cinema": "Palace Electric Cinema Canberra",
-      "start": "2026-12-07T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "love-actually",
       "title": "Love Actually",
@@ -152,6 +132,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "love-actually",
+      "title": "Love Actually",
+      "year": 2003,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "the-holiday-20th-anniversary",
       "title": "The Holiday - 20th Anniversary",
       "year": 2006,
@@ -192,11 +182,31 @@
       "poster_url": ""
     },
     {
+      "film_id": "the-holiday-20th-anniversary",
+      "title": "The Holiday - 20th Anniversary",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "black-christmas",
       "title": "Black Christmas",
       "year": 1974,
       "cinema": "Palace Electric Cinema Canberra",
       "start": "2026-12-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "love-actually",
+      "title": "Love Actually",
+      "year": 2003,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-15T00:00:00",
       "description": "",
       "ticket_url": "",
       "poster_url": ""
@@ -726,7 +736,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 13
+      "count": 16
     },
     {
       "cinema": "NFSA Arc Cinema",
@@ -736,7 +746,7 @@
     {
       "cinema": "Palace Electric Cinema Canberra",
       "status": "ok",
-      "count": 5
+      "count": 4
     },
     {
       "cinema": "Limelight Tuggeranong",
@@ -759,7 +769,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 47,
+      "count": 46,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
