@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:23:26.313093+00:00",
+  "updated_at": "2026-12-09T03:54:33.312643+00:00",
   "sessions": [
     {
       "film_id": "love-actually",
@@ -612,6 +612,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "heavy-metal",
+      "title": "Heavy Metal",
+      "year": 1981,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "o-brother-where-art-thou",
       "title": "O Brother, Where Art Thou?",
       "year": 2000,
@@ -730,13 +740,243 @@
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/three-colors-red-4812",
       "poster_url": ""
+    },
+    {
+      "film_id": "anomalisa",
+      "title": "Anomalisa",
+      "year": 2015,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "waking-life",
+      "title": "Waking Life",
+      "year": 2001,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-09T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "red-sun",
+      "title": "Red Sun",
+      "year": 1971,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "13-assassins",
+      "title": "13 Assassins",
+      "year": 2010,
+      "cinema": "Dendy Canberra",
+      "start": "2027-06-25T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "north-by-northwest",
+      "title": "North by Northwest",
+      "year": 1959,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-06T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "north-by-northwest",
+      "title": "North by Northwest",
+      "year": 1959,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-09T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "north-by-northwest",
+      "title": "North by Northwest",
+      "year": 1959,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-11T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "dial-m-for-murder",
+      "title": "Dial M for Murder",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "satan-s-sword",
+      "title": "Satan's Sword",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "dial-m-for-murder",
+      "title": "Dial M for Murder",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-16T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "dial-m-for-murder",
+      "title": "Dial M for Murder",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-18T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-birds",
+      "title": "The Birds",
+      "year": 1963,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-20T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-birds",
+      "title": "The Birds",
+      "year": 1963,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-23T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-birds",
+      "title": "The Birds",
+      "year": 1963,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-25T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "psycho",
+      "title": "Psycho",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-27T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "psycho",
+      "title": "Psycho",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-30T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "psycho",
+      "title": "Psycho",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-01T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "django",
+      "title": "Django",
+      "year": 1966,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "vertigo",
+      "title": "Vertigo",
+      "year": 1958,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-24T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "vertigo",
+      "title": "Vertigo",
+      "year": 1958,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-27T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "vertigo",
+      "title": "Vertigo",
+      "year": 1958,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-29T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "duck-you-sucker",
+      "title": "Duck, You Sucker",
+      "year": 1971,
+      "cinema": "Dendy Canberra",
+      "start": "2027-10-08T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "death-rides-a-horse",
+      "title": "Death Rides a Horse",
+      "year": 1967,
+      "cinema": "Dendy Canberra",
+      "start": "2027-11-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
     }
   ],
   "sources": [
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 16
+      "count": 40
     },
     {
       "cinema": "NFSA Arc Cinema",
