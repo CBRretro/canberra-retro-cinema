@@ -110,19 +110,25 @@ def collect_dendy(url, today_year):
         value = node.get("@type", [])
         return [value] if isinstance(value, str) else value
 
-    def year_from_text(movie):
+    def year_from_text(movie, title=""):
         description = BeautifulSoup(str(movie.get("description", "")), "html.parser").get_text(" ", strip=True)
-        match = re.search(r"\((19\d{2}|20\d{2})\)", description)
-        if not match:
-            match = re.search(
-                r"(?:first released|originally released|released|premiered)\s+(?:in\s+)?(19\d{2}|20\d{2})",
-                description,
-                re.IGNORECASE,
-            )
-        if match:
-            return int(match.group(1)), description
+
+        # Prefer an explicitly stated original year in the description or title.
+        # Dendy's releaseDate can be the upcoming re-release date (e.g. a 2027
+        # anniversary screening), not the film's original release year.
+        for source_text in (description, str(title or movie.get("name") or "")):
+            match = re.search(r"\\((19\\d{2}|20\\d{2})\\)", source_text)
+            if not match:
+                match = re.search(
+                    r"(?:first released|originally released|released|premiered)\\s+(?:in\\s+)?(19\\d{2}|20\\d{2})",
+                    source_text,
+                    re.IGNORECASE,
+                )
+            if match:
+                return int(match.group(1)), description
+
         published = movie.get("datePublished") or movie.get("releaseDate") or ""
-        match = re.search(r"(19\d{2}|20\d{2})", str(published))
+        match = re.search(r"(19\\d{2}|20\\d{2})", str(published))
         return (int(match.group(1)) if match else None), description
 
     now_soup = get_soup(url)
@@ -305,7 +311,7 @@ def collect_dendy(url, today_year):
             print("WARN Dendy public dates", title, str(exc)[:700])
             continue
 
-        year, year_description = year_from_text(movie)
+        year, year_description = year_from_text(movie, title)
         # Dendy's Citizen Kane page reports its 2026 re-release date as
         # releaseDate; preserve the film's original release year for the
         # retro-film eligibility check.
