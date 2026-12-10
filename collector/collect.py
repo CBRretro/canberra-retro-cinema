@@ -117,10 +117,10 @@ def collect_dendy(url, today_year):
         # Dendy's releaseDate can be the upcoming re-release date (e.g. a 2027
         # anniversary screening), not the film's original release year.
         for source_text in (description, str(title or movie.get("name") or "")):
-            match = re.search(r"\\((19\\d{2}|20\\d{2})\\)", source_text)
+            match = re.search(r"\((19\d{2}|20\d{2})\)", source_text)
             if not match:
                 match = re.search(
-                    r"(?:first released|originally released|released|premiered)\\s+(?:in\\s+)?(19\\d{2}|20\\d{2})",
+                    r"(?:first released|originally released|released|premiered)\s+(?:in\s+)?(19\d{2}|20\d{2})",
                     source_text,
                     re.IGNORECASE,
                 )
@@ -128,7 +128,7 @@ def collect_dendy(url, today_year):
                 return int(match.group(1)), description
 
         published = movie.get("datePublished") or movie.get("releaseDate") or ""
-        match = re.search(r"(19\\d{2}|20\\d{2})", str(published))
+        match = re.search(r"(19\d{2}|20\d{2})", str(published))
         return (int(match.group(1)) if match else None), description
 
     now_soup = get_soup(url)
