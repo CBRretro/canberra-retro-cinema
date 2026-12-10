@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-09T20:58:26.863307+00:00",
+  "updated_at": "2026-12-10T00:37:05.602304+00:00",
   "sessions": [
+    {
+      "film_id": "love-actually",
+      "title": "Love Actually",
+      "year": 2003,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "pan-s-labyrinth",
+      "title": "Pan's Labyrinth",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-holiday-20th-anniversary",
+      "title": "The Holiday - 20th Anniversary",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
     {
       "film_id": "blue-velvet",
       "title": "Blue Velvet",
@@ -9,6 +39,16 @@
       "start": "2026-12-10T19:00:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/blue-velvet-4766",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-holiday-20th-anniversary",
+      "title": "The Holiday - 20th Anniversary",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-11T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -42,6 +82,26 @@
       "poster_url": ""
     },
     {
+      "film_id": "love-actually",
+      "title": "Love Actually",
+      "year": 2003,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "pan-s-labyrinth",
+      "title": "Pan's Labyrinth",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "bff26-the-italian-job",
       "title": "BFF26 The Italian Job",
       "year": null,
@@ -72,6 +132,26 @@
       "poster_url": ""
     },
     {
+      "film_id": "love-actually",
+      "title": "Love Actually",
+      "year": 2003,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-holiday-20th-anniversary",
+      "title": "The Holiday - 20th Anniversary",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "the-muppet-christmas-carol",
       "title": "The Muppet Christmas Carol",
       "year": 1992,
@@ -82,11 +162,71 @@
       "poster_url": ""
     },
     {
+      "film_id": "love-actually",
+      "title": "Love Actually",
+      "year": 2003,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "pan-s-labyrinth",
+      "title": "Pan's Labyrinth",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-holiday-20th-anniversary",
+      "title": "The Holiday - 20th Anniversary",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "black-christmas",
       "title": "Black Christmas",
       "year": 1974,
       "cinema": "Palace Electric Cinema Canberra",
       "start": "2026-12-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "love-actually",
+      "title": "Love Actually",
+      "year": 2003,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-holiday-20th-anniversary",
+      "title": "The Holiday - 20th Anniversary",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "it-s-a-wonderful-life",
+      "title": "It's a Wonderful Life",
+      "year": 1946,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-17T00:00:00",
       "description": "",
       "ticket_url": "",
       "poster_url": ""
@@ -109,6 +249,16 @@
       "start": "2026-12-18T20:00:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/die-hard-4770",
+      "poster_url": ""
+    },
+    {
+      "film_id": "it-s-a-wonderful-life",
+      "title": "It's a Wonderful Life",
+      "year": 1946,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-19T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -149,6 +299,16 @@
       "start": "2026-12-20T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/the-pink-panther-4772",
+      "poster_url": ""
+    },
+    {
+      "film_id": "it-s-a-wonderful-life",
+      "title": "It's a Wonderful Life",
+      "year": 1946,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-21T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -232,6 +392,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "two-hands",
+      "title": "Two Hands",
+      "year": 1999,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-07T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "exit-through-the-gift-shop",
       "title": "Exit Through the Gift Shop",
       "year": 2010,
@@ -272,6 +442,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "chinatown",
+      "title": "Chinatown",
+      "year": 1974,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "double-indemnity",
       "title": "Double Indemnity",
       "year": 1944,
@@ -279,6 +459,16 @@
       "start": "2027-01-10T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/double-indemnity-4783",
+      "poster_url": ""
+    },
+    {
+      "film_id": "close-encounters-of-the-third-kind",
+      "title": "Close Encounters of the Third Kind",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -312,6 +502,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "close-encounters-of-the-third-kind",
+      "title": "Close Encounters of the Third Kind",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-16T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "black-cat-white-cat",
       "title": "Black Cat, White Cat",
       "year": 1998,
@@ -329,6 +529,36 @@
       "start": "2027-01-17T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/the-big-sleep-4787",
+      "poster_url": ""
+    },
+    {
+      "film_id": "close-encounters-of-the-third-kind",
+      "title": "Close Encounters of the Third Kind",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-18T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "zodiac",
+      "title": "Zodiac",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-21T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "my-neighbour-totoro",
+      "title": "My Neighbour Totoro",
+      "year": 1988,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-21T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -352,6 +582,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "zodiac",
+      "title": "Zodiac",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-23T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "the-blue-angel",
       "title": "The Blue Angel",
       "year": 1930,
@@ -369,6 +609,26 @@
       "start": "2027-01-24T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/out-of-the-past-4791",
+      "poster_url": ""
+    },
+    {
+      "film_id": "zodiac",
+      "title": "Zodiac",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-25T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "persona",
+      "title": "Persona",
+      "year": 1966,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-27T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -392,6 +652,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "persona",
+      "title": "Persona",
+      "year": 1966,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-31T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "the-third-man",
       "title": "The Third Man",
       "year": 1949,
@@ -399,6 +669,26 @@
       "start": "2027-01-31T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/the-third-man-4795",
+      "poster_url": ""
+    },
+    {
+      "film_id": "monty-python-and-the-holy-grail",
+      "title": "Monty Python and the Holy Grail",
+      "year": 1975,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-03T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "inception",
+      "title": "Inception",
+      "year": 2010,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-04T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -432,6 +722,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "monty-python-and-the-holy-grail",
+      "title": "Monty Python and the Holy Grail",
+      "year": 1975,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-07T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "the-red-shoes",
       "title": "The Red Shoes",
       "year": 1948,
@@ -439,6 +739,26 @@
       "start": "2027-02-07T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/the-red-shoes-4799",
+      "poster_url": ""
+    },
+    {
+      "film_id": "brief-encounter",
+      "title": "Brief Encounter",
+      "year": 1945,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "singin-in-the-rain",
+      "title": "Singin' in the Rain",
+      "year": 1952,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-11T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -452,6 +772,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "heavy-metal",
+      "title": "Heavy Metal",
+      "year": 1981,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "o-brother-where-art-thou",
       "title": "O Brother, Where Art Thou?",
       "year": 2000,
@@ -459,6 +789,16 @@
       "start": "2027-02-12T20:00:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/o-brother-where-art-thou-the-lucky-stars-4802",
+      "poster_url": ""
+    },
+    {
+      "film_id": "singin-in-the-rain",
+      "title": "Singin' in the Rain",
+      "year": 1952,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -482,6 +822,36 @@
       "poster_url": ""
     },
     {
+      "film_id": "brief-encounter",
+      "title": "Brief Encounter",
+      "year": 1945,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "eternal-sunshine-of-the-spotless-mind",
+      "title": "Eternal Sunshine of the Spotless Mind",
+      "year": 2004,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "roman-holiday",
+      "title": "Roman Holiday",
+      "year": 1953,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "the-scent-of-green-papaya",
       "title": "The Scent of Green Papaya",
       "year": 1993,
@@ -489,6 +859,46 @@
       "start": "2027-02-14T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/the-scent-of-green-papaya-4804",
+      "poster_url": ""
+    },
+    {
+      "film_id": "singin-in-the-rain",
+      "title": "Singin' in the Rain",
+      "year": 1952,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "apocalypse-now-final-cut-4k-re-release",
+      "title": "Apocalypse Now Final Cut (4K Re-release)",
+      "year": 1979,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-17T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "district-9",
+      "title": "District 9",
+      "year": 2009,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-18T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "hot-fuzz",
+      "title": "Hot Fuzz",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-18T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -512,6 +922,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "hot-fuzz",
+      "title": "Hot Fuzz",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-20T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "queen-kelly",
       "title": "Queen Kelly",
       "year": 1929,
@@ -519,6 +939,16 @@
       "start": "2027-02-20T19:00:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/queen-kelly-4807",
+      "poster_url": ""
+    },
+    {
+      "film_id": "apocalypse-now-final-cut-4k-re-release",
+      "title": "Apocalypse Now Final Cut (4K Re-release)",
+      "year": 1979,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-21T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -532,6 +962,36 @@
       "poster_url": ""
     },
     {
+      "film_id": "hot-fuzz",
+      "title": "Hot Fuzz",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-22T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-big-lebowski",
+      "title": "The Big Lebowski",
+      "year": 1998,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-24T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "atonement",
+      "title": "Atonement",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-25T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "enter-the-void",
       "title": "Enter the Void",
       "year": 2009,
@@ -539,6 +999,16 @@
       "start": "2027-02-25T19:00:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/enter-the-void-4809",
+      "poster_url": ""
+    },
+    {
+      "film_id": "49th-parallel",
+      "title": "49th Parallel",
+      "year": 1941,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-26T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -562,6 +1032,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "atonement",
+      "title": "Atonement",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-27T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "three-colours-red",
       "title": "Three Colours: Red",
       "year": 1994,
@@ -570,13 +1050,1333 @@
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/three-colors-red-4812",
       "poster_url": ""
+    },
+    {
+      "film_id": "the-big-lebowski",
+      "title": "The Big Lebowski",
+      "year": 1998,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-28T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "49th-parallel",
+      "title": "49th Parallel",
+      "year": 1941,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-01T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "atonement",
+      "title": "Atonement",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-01T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-third-man-black-white",
+      "title": "The Third Man (Black & White)",
+      "year": 1949,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-03T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "49th-parallel",
+      "title": "49th Parallel",
+      "year": 1941,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-03T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "alien-directors-cut",
+      "title": "Alien - Directors Cut",
+      "year": 1979,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-04T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "predator",
+      "title": "Predator",
+      "year": 1987,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-04T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-life-and-death-of-colonel-blimp",
+      "title": "The Life and Death of Colonel Blimp",
+      "year": 1943,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-05T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "predator",
+      "title": "Predator",
+      "year": 1987,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-06T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-third-man-black-white",
+      "title": "The Third Man (Black & White)",
+      "year": 1949,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-07T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-life-and-death-of-colonel-blimp",
+      "title": "The Life and Death of Colonel Blimp",
+      "year": 1943,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-08T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "predator",
+      "title": "Predator",
+      "year": 1987,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-08T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-life-and-death-of-colonel-blimp",
+      "title": "The Life and Death of Colonel Blimp",
+      "year": 1943,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "amores-perros",
+      "title": "Amores Perros",
+      "year": 2000,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "saturday-night-fever",
+      "title": "Saturday Night Fever",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-11T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "a-canterbury-tale",
+      "title": "A Canterbury Tale",
+      "year": 1944,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "anomalisa",
+      "title": "Anomalisa",
+      "year": 2015,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "saturday-night-fever",
+      "title": "Saturday Night Fever",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "war-and-peace",
+      "title": "War and Peace",
+      "year": 1968,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "amores-perros",
+      "title": "Amores Perros",
+      "year": 2000,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "a-canterbury-tale",
+      "title": "A Canterbury Tale",
+      "year": 1944,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "saturday-night-fever",
+      "title": "Saturday Night Fever",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "a-canterbury-tale",
+      "title": "A Canterbury Tale",
+      "year": 1944,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-17T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "double-indemnity",
+      "title": "Double Indemnity",
+      "year": 1944,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-17T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "cowboy-bebop-the-movie",
+      "title": "Cowboy Bebop: The Movie",
+      "year": 2001,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-18T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-last-wave",
+      "title": "The Last Wave",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-18T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "a-matter-of-life-and-death",
+      "title": "A Matter of Life and Death",
+      "year": 1946,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-19T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-last-wave",
+      "title": "The Last Wave",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-20T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "double-indemnity",
+      "title": "Double Indemnity",
+      "year": 1944,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-21T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "a-matter-of-life-and-death",
+      "title": "A Matter of Life and Death",
+      "year": 1946,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-22T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-last-wave",
+      "title": "The Last Wave",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-22T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "a-matter-of-life-and-death",
+      "title": "A Matter of Life and Death",
+      "year": 1946,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-24T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "before-sunrise",
+      "title": "Before Sunrise",
+      "year": 1995,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-24T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "rashomon-2k-restoration",
+      "title": "Rashomon (2K Restoration)",
+      "year": 1950,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-25T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "black-narcissus-colour",
+      "title": "Black Narcissus (Colour)",
+      "year": 1947,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-26T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "rashomon-2k-restoration",
+      "title": "Rashomon (2K Restoration)",
+      "year": 1950,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-27T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "before-sunrise",
+      "title": "Before Sunrise",
+      "year": 1995,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-28T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "rashomon-2k-restoration",
+      "title": "Rashomon (2K Restoration)",
+      "year": 1950,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-29T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "black-narcissus-colour",
+      "title": "Black Narcissus (Colour)",
+      "year": 1947,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-29T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "black-narcissus-colour",
+      "title": "Black Narcissus (Colour)",
+      "year": 1947,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-31T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "koyaanisqatsi",
+      "title": "Koyaanisqatsi",
+      "year": 1983,
+      "cinema": "Dendy Canberra",
+      "start": "2027-03-31T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-red-shoes",
+      "title": "The Red Shoes",
+      "year": 1948,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-02T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "koyaanisqatsi",
+      "title": "Koyaanisqatsi",
+      "year": 1983,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-04T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-red-shoes",
+      "title": "The Red Shoes",
+      "year": 1948,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-05T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-red-shoes",
+      "title": "The Red Shoes",
+      "year": 1948,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-07T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "spartacus",
+      "title": "Spartacus",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-07T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "wings",
+      "title": "Wings",
+      "year": 1927,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-08T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-tales-of-hoffmann",
+      "title": "The Tales of Hoffmann",
+      "year": 1951,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-09T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "waking-life",
+      "title": "Waking Life",
+      "year": 2001,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-09T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "wings",
+      "title": "Wings",
+      "year": 1927,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "spartacus",
+      "title": "Spartacus",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-11T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-tales-of-hoffmann",
+      "title": "The Tales of Hoffmann",
+      "year": 1951,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "wings",
+      "title": "Wings",
+      "year": 1927,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-tales-of-hoffmann",
+      "title": "The Tales of Hoffmann",
+      "year": 1951,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "grave-of-the-fireflies",
+      "title": "Grave of the Fireflies",
+      "year": 1988,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "annie-hall",
+      "title": "Annie Hall",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "wall-e",
+      "title": "WALL·E",
+      "year": 2008,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "annie-hall",
+      "title": "Annie Hall",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-17T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "grave-of-the-fireflies",
+      "title": "Grave of the Fireflies",
+      "year": 1988,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-18T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "annie-hall",
+      "title": "Annie Hall",
+      "year": 1977,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-19T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-wizard-of-oz",
+      "title": "The Wizard of Oz",
+      "year": 1939,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-21T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "infernal-affairs",
+      "title": "Infernal Affairs",
+      "year": 2002,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-22T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "infernal-affairs",
+      "title": "Infernal Affairs",
+      "year": 2002,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-24T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-wizard-of-oz",
+      "title": "The Wizard of Oz",
+      "year": 1939,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-25T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "infernal-affairs",
+      "title": "Infernal Affairs",
+      "year": 2002,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-26T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "mystery-train",
+      "title": "Mystery Train",
+      "year": 1989,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-28T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "la-haine",
+      "title": "La Haine",
+      "year": 1995,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-29T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-graduate",
+      "title": "The Graduate",
+      "year": 1967,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-29T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-graduate",
+      "title": "The Graduate",
+      "year": 1967,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-01T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "mystery-train",
+      "title": "Mystery Train",
+      "year": 1989,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-02T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-graduate",
+      "title": "The Graduate",
+      "year": 1967,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-03T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-elephant-man",
+      "title": "The Elephant Man",
+      "year": 1980,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-05T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "gattaca",
+      "title": "Gattaca",
+      "year": 1997,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-06T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "gattaca",
+      "title": "Gattaca",
+      "year": 1997,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-08T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-elephant-man",
+      "title": "The Elephant Man",
+      "year": 1980,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-09T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "gattaca",
+      "title": "Gattaca",
+      "year": 1997,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "mulholland-drive-4k-restoration",
+      "title": "Mulholland Drive - 4K Restoration",
+      "year": 2001,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "crouching-tiger-hidden-dragon",
+      "title": "Crouching Tiger, Hidden Dragon",
+      "year": 2000,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "funny-games",
+      "title": "Funny Games",
+      "year": 1997,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "red-sun",
+      "title": "Red Sun",
+      "year": 1971,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "a-brighter-summer-day",
+      "title": "A Brighter Summer Day",
+      "year": 1991,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "funny-games",
+      "title": "Funny Games",
+      "year": 1997,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "mulholland-drive-4k-restoration",
+      "title": "Mulholland Drive - 4K Restoration",
+      "year": 2001,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-16T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "funny-games",
+      "title": "Funny Games",
+      "year": 1997,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-17T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "groundhog-day",
+      "title": "Groundhog Day",
+      "year": 1993,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-19T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "there-will-be-blood",
+      "title": "There Will Be Blood",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-20T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "there-will-be-blood",
+      "title": "There Will Be Blood",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-22T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "groundhog-day",
+      "title": "Groundhog Day",
+      "year": 1993,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-23T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "there-will-be-blood",
+      "title": "There Will Be Blood",
+      "year": 2007,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-24T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "princess-mononoke",
+      "title": "Princess Mononoke",
+      "year": 1997,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-27T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-life-aquatic-with-steve-zissou",
+      "title": "The Life Aquatic with Steve Zissou",
+      "year": 2004,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-27T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "princess-mononoke",
+      "title": "Princess Mononoke",
+      "year": 1997,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-29T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "princess-mononoke",
+      "title": "Princess Mononoke",
+      "year": 1997,
+      "cinema": "Dendy Canberra",
+      "start": "2027-05-31T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "creature-from-the-black-lagoon",
+      "title": "Creature from the Black Lagoon",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-06-02T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "cool-hand-luke",
+      "title": "Cool Hand Luke",
+      "year": 1967,
+      "cinema": "Dendy Canberra",
+      "start": "2027-06-03T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "cool-hand-luke",
+      "title": "Cool Hand Luke",
+      "year": 1967,
+      "cinema": "Dendy Canberra",
+      "start": "2027-06-05T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "creature-from-the-black-lagoon",
+      "title": "Creature from the Black Lagoon",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-06-06T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "cool-hand-luke",
+      "title": "Cool Hand Luke",
+      "year": 1967,
+      "cinema": "Dendy Canberra",
+      "start": "2027-06-07T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-fugitive",
+      "title": "The Fugitive",
+      "year": 1947,
+      "cinema": "Dendy Canberra",
+      "start": "2027-06-09T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-fugitive",
+      "title": "The Fugitive",
+      "year": 1947,
+      "cinema": "Dendy Canberra",
+      "start": "2027-06-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "13-assassins",
+      "title": "13 Assassins",
+      "year": 2010,
+      "cinema": "Dendy Canberra",
+      "start": "2027-06-25T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "once-upon-a-time-in-america-extended-edition",
+      "title": "Once Upon a Time in America - Extended Edition",
+      "year": 1984,
+      "cinema": "Dendy Canberra",
+      "start": "2027-07-17T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "north-by-northwest",
+      "title": "North by Northwest",
+      "year": 1959,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-06T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "north-by-northwest",
+      "title": "North by Northwest",
+      "year": 1959,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-09T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "north-by-northwest",
+      "title": "North by Northwest",
+      "year": 1959,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-11T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "dial-m-for-murder",
+      "title": "Dial M for Murder",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "satan-s-sword",
+      "title": "Satan's Sword",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "dial-m-for-murder",
+      "title": "Dial M for Murder",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-16T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "dial-m-for-murder",
+      "title": "Dial M for Murder",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-18T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-birds",
+      "title": "The Birds",
+      "year": 1963,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-20T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-birds",
+      "title": "The Birds",
+      "year": 1963,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-23T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-birds",
+      "title": "The Birds",
+      "year": 1963,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-25T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "psycho",
+      "title": "Psycho",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-27T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "psycho",
+      "title": "Psycho",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-30T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "psycho",
+      "title": "Psycho",
+      "year": 1960,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-01T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "frenzy",
+      "title": "Frenzy",
+      "year": 1972,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-03T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "frenzy",
+      "title": "Frenzy",
+      "year": 1972,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-06T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "frenzy",
+      "title": "Frenzy",
+      "year": 1972,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-08T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "strangers-on-a-train",
+      "title": "Strangers on a Train",
+      "year": 1951,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "django",
+      "title": "Django",
+      "year": 1966,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-10T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "strangers-on-a-train",
+      "title": "Strangers on a Train",
+      "year": 1951,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "strangers-on-a-train",
+      "title": "Strangers on a Train",
+      "year": 1951,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-15T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "rear-window",
+      "title": "Rear Window",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-17T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "das-boot-complete-uncut-version",
+      "title": "Das Boot - Complete Uncut Version",
+      "year": 1981,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-18T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "rear-window",
+      "title": "Rear Window",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-20T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "rear-window",
+      "title": "Rear Window",
+      "year": 1954,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-22T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "vertigo",
+      "title": "Vertigo",
+      "year": 1958,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-24T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "vertigo",
+      "title": "Vertigo",
+      "year": 1958,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-27T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "vertigo",
+      "title": "Vertigo",
+      "year": 1958,
+      "cinema": "Dendy Canberra",
+      "start": "2027-09-29T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "duck-you-sucker",
+      "title": "Duck, You Sucker",
+      "year": 1971,
+      "cinema": "Dendy Canberra",
+      "start": "2027-10-08T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "death-rides-a-horse",
+      "title": "Death Rides a Horse",
+      "year": 1967,
+      "cinema": "Dendy Canberra",
+      "start": "2027-11-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "fanny-and-alexander-tv-miniseries",
+      "title": "Fanny and Alexander - TV Miniseries",
+      "year": 1982,
+      "cinema": "Dendy Canberra",
+      "start": "2027-11-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
     }
   ],
   "sources": [
     {
       "cinema": "Dendy Canberra",
-      "status": "no supported events found",
-      "count": 0
+      "status": "ok",
+      "count": 180
     },
     {
       "cinema": "NFSA Arc Cinema",
