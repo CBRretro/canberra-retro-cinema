@@ -1,36 +1,6 @@
 {
-  "updated_at": "2026-12-10T00:37:05.602304+00:00",
+  "updated_at": "2026-12-10T14:33:10.010823+00:00",
   "sessions": [
-    {
-      "film_id": "love-actually",
-      "title": "Love Actually",
-      "year": 2003,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-10T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "pan-s-labyrinth",
-      "title": "Pan's Labyrinth",
-      "year": 2006,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-10T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "the-holiday-20th-anniversary",
-      "title": "The Holiday - 20th Anniversary",
-      "year": 2006,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-10T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "blue-velvet",
       "title": "Blue Velvet",
@@ -2062,6 +2032,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "la-haine",
+      "title": "La Haine",
+      "year": 1995,
+      "cinema": "Dendy Canberra",
+      "start": "2027-07-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "once-upon-a-time-in-america-extended-edition",
       "title": "Once Upon a Time in America - Extended Edition",
       "year": 1984,
@@ -2376,7 +2356,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 180
+      "count": 178
     },
     {
       "cinema": "NFSA Arc Cinema",
