@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:56:16.279217+00:00",
+  "updated_at": "2026-12-12T22:09:31.600562+00:00",
   "sessions": [
     {
       "film_id": "legally-blonde",
@@ -9,6 +9,16 @@
       "start": "2026-12-12T19:00:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/legally-blonde-4767",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-holiday-20th-anniversary",
+      "title": "The Holiday - 20th Anniversary",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-13T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -22,11 +32,31 @@
       "poster_url": ""
     },
     {
+      "film_id": "the-holiday-20th-anniversary",
+      "title": "The Holiday - 20th Anniversary",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "black-christmas",
       "title": "Black Christmas",
       "year": 1974,
       "cinema": "Palace Electric Cinema Canberra",
       "start": "2026-12-14T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "the-holiday-20th-anniversary",
+      "title": "The Holiday - 20th Anniversary",
+      "year": 2006,
+      "cinema": "Dendy Canberra",
+      "start": "2026-12-15T00:00:00",
       "description": "",
       "ticket_url": "",
       "poster_url": ""
@@ -3456,7 +3486,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 295
+      "count": 298
     },
     {
       "cinema": "NFSA Arc Cinema",
