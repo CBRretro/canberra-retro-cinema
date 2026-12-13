@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-12T22:09:31.600562+00:00",
+  "updated_at": "2026-12-13T13:27:33.838905+00:00",
   "sessions": [
-    {
-      "film_id": "legally-blonde",
-      "title": "Legally Blonde",
-      "year": 2001,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-12-12T19:00:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/legally-blonde-4767",
-      "poster_url": ""
-    },
-    {
-      "film_id": "the-holiday-20th-anniversary",
-      "title": "The Holiday - 20th Anniversary",
-      "year": 2006,
-      "cinema": "Dendy Canberra",
-      "start": "2026-12-13T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "the-muppet-christmas-carol",
       "title": "The Muppet Christmas Carol",
@@ -3486,7 +3466,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 298
+      "count": 297
     },
     {
       "cinema": "NFSA Arc Cinema",
@@ -3519,7 +3499,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 44,
+      "count": 43,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
