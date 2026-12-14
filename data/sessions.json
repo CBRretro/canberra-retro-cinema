@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-14T03:15:32.269252+00:00",
+  "updated_at": "2026-12-14T07:54:53.432904+00:00",
   "sessions": [
-    {
-      "film_id": "black-christmas",
-      "title": "Black Christmas",
-      "year": 1974,
-      "cinema": "Palace Electric Cinema Canberra",
-      "start": "2026-12-14T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "it-s-a-wonderful-life",
       "title": "It's a Wonderful Life",
@@ -3446,7 +3436,7 @@
     {
       "cinema": "Palace Electric Cinema Canberra",
       "status": "ok",
-      "count": 3
+      "count": 2
     },
     {
       "cinema": "Limelight Tuggeranong",
