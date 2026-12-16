@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:07:33.552444+00:00",
+  "updated_at": "2026-12-16T06:00:57.169488+00:00",
   "sessions": [
     {
       "film_id": "it-s-a-wonderful-life",
@@ -159,6 +159,16 @@
       "start": "2027-01-03T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/the-maltese-falcon-4779",
+      "poster_url": ""
+    },
+    {
+      "film_id": "chinatown",
+      "title": "Chinatown",
+      "year": 1974,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-06T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -570,16 +580,6 @@
       "description": "",
       "ticket_url": "",
       "poster_url": ""
-    },
-    {
-      "film_id": "metropolis-reconstructed-restored",
-      "title": "Metropolis: Reconstructed & Restored",
-      "year": 1927,
-      "cinema": "ANU Film Group",
-      "start": "2027-02-13T19:30:00",
-      "description": "In the year 2026, wealthy industrialist's son Freder (Gustav Fröhlich) lives in luxury amidst a towering futuristic utopia until he discovers a subterranean world where impoverished labourers work to power the city. Inspired by the saintly Maria (Brigitte Helm) and her advocacy for equality and reform, Freder vows to help the workers, sparking a revolutionary chain of events that ultimately threatens the entire metropolis. Fritz Lang's landmark 1927 sci-fi masterpiece is perhaps the most influential silent film in history, having served as the inspiration for everything from Star Wars to The Matrix. And now, following the recent discovery in Argentina of crucial long-lost footage, Lang's complete dystopian epic can finally be experienced as originally intended when it first premiered 100 years ago. In addition to reinstating the 25 minutes of missing footage, this definitive version of t",
-      "ticket_url": "https://www.anufg.org.au/filminfo/20270213.html",
-      "poster_url": "https://www.anufg.org.au/uploads/film/poster/5713/c30f7d4d21343e434b583c9fde230426.jpg"
     },
     {
       "film_id": "sunset-boulevard",
@@ -1227,6 +1227,16 @@
       "year": 1983,
       "cinema": "Dendy Canberra",
       "start": "2027-03-31T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
+      "film_id": "blue-velvet",
+      "title": "Blue Velvet",
+      "year": 1986,
+      "cinema": "Dendy Canberra",
+      "start": "2027-04-01T00:00:00",
       "description": "",
       "ticket_url": "",
       "poster_url": ""
@@ -3426,7 +3436,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 295
+      "count": 297
     },
     {
       "cinema": "NFSA Arc Cinema",
@@ -3450,11 +3460,10 @@
     },
     {
       "cinema": "ANU Film Group",
-      "status": "ok",
-      "count": 1,
+      "status": "fetch error",
+      "count": 0,
       "programme_url": "https://www.anufg.org.au/programme",
-      "film_pages_checked": 58,
-      "detail": ""
+      "detail": "HTTPSConnectionPool(host='www.anufg.org.au', port=443): Max retries exceeded with url: /programme (Caused by NewConnectionError(\"HTTPSConnection(host='www.anufg.org.au', port=443): Failed to establish"
     },
     {
       "cinema": "NFSA Arc Cinema",
