@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-17T22:06:22.522936+00:00",
+  "updated_at": "2026-12-18T05:20:38.882099+00:00",
   "sessions": [
-    {
-      "film_id": "love-actually",
-      "title": "Love Actually",
-      "year": 2003,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-12-17T20:00:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/love-actually-4769",
-      "poster_url": ""
-    },
     {
       "film_id": "die-hard",
       "title": "Die Hard",
@@ -3499,7 +3489,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 42,
+      "count": 41,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
