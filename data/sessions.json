@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-18T22:02:25.589310+00:00",
+  "updated_at": "2026-12-19T05:10:31.920191+00:00",
   "sessions": [
-    {
-      "film_id": "die-hard",
-      "title": "Die Hard",
-      "year": 1988,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-12-18T20:00:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/die-hard-4770",
-      "poster_url": ""
-    },
     {
       "film_id": "tokyo-godfathers",
       "title": "Tokyo Godfathers",
@@ -3489,7 +3479,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 41,
+      "count": 40,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
