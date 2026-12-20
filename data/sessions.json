@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-19T21:19:25.924484+00:00",
+  "updated_at": "2026-12-20T04:59:47.122479+00:00",
   "sessions": [
-    {
-      "film_id": "tokyo-godfathers",
-      "title": "Tokyo Godfathers",
-      "year": 2003,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-12-19T20:00:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/tokyo-godfathers-4771",
-      "poster_url": ""
-    },
-    {
-      "film_id": "it-s-a-wonderful-life",
-      "title": "It's A Wonderful Life",
-      "year": 1946,
-      "cinema": "Palace Electric Cinema Canberra",
-      "start": "2026-12-20T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "the-pink-panther",
       "title": "The Pink Panther",
@@ -3456,7 +3436,7 @@
     {
       "cinema": "Palace Electric Cinema Canberra",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "cinema": "Limelight Tuggeranong",
@@ -3479,7 +3459,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 40,
+      "count": 39,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
