@@ -5,30 +5,6 @@
   "status": "PROVISIONAL TEST DATA — verify against the live NFSA event pages before treating as authoritative",
   "sessions": [
     {
-      "title": "Love Actually",
-      "year": 2003,
-      "start": "2026-12-17T20:00:00",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/love-actually-4769"
-    },
-    {
-      "title": "Die Hard",
-      "year": 1988,
-      "start": "2026-12-18T20:00:00",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/die-hard-4770"
-    },
-    {
-      "title": "Tokyo Godfathers",
-      "year": 2003,
-      "start": "2026-12-19T20:00:00",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/tokyo-godfathers-4771"
-    },
-    {
-      "title": "The Pink Panther",
-      "year": 1963,
-      "start": "2026-12-20T13:30:00",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/the-pink-panther-4772"
-    },
-    {
       "title": "Red Dog",
       "year": 2011,
       "start": "2026-12-26T13:30:00",
@@ -159,6 +135,12 @@
       "year": 1949,
       "start": "2027-01-31T13:30:00",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/the-third-man-4795"
+    },
+    {
+      "title": "Local Hero",
+      "year": 1983,
+      "start": "2027-02-01T13:00:00",
+      "ticket_url": "https://tickets.nfsa.gov.au/Events/Local-Hero"
     },
     {
       "title": "The Long Goodbye",
