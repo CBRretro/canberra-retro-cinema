@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-21T05:37:20.778427+00:00",
+  "updated_at": "2026-12-21T15:12:31.597138+00:00",
   "sessions": [
-    {
-      "film_id": "the-nightmare-before-christmas",
-      "title": "The Nightmare Before Christmas",
-      "year": 1993,
-      "cinema": "Palace Electric Cinema Canberra",
-      "start": "2026-12-21T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
     {
       "film_id": "red-dog",
       "title": "Red Dog",
@@ -3435,8 +3425,8 @@
     },
     {
       "cinema": "Palace Electric Cinema Canberra",
-      "status": "ok",
-      "count": 1
+      "status": "no supported sessions found",
+      "count": 0
     },
     {
       "cinema": "Limelight Tuggeranong",
