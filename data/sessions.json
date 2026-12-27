@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:44:19.381540+00:00",
+  "updated_at": "2026-12-27T13:14:26.318176+00:00",
   "sessions": [
     {
       "film_id": "muriel-s-wedding",
@@ -2082,41 +2082,11 @@
       "poster_url": ""
     },
     {
-      "film_id": "the-assassination-of-jesse-james-by-the-coward-robert-ford",
-      "title": "The Assassination of Jesse James by the Coward Robert Ford",
-      "year": 2007,
-      "cinema": "Dendy Canberra",
-      "start": "2027-07-15T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
       "film_id": "once-upon-a-time-in-america-extended-edition",
       "title": "Once Upon a Time in America - Extended Edition",
       "year": 1984,
       "cinema": "Dendy Canberra",
       "start": "2027-07-17T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "the-assassination-of-jesse-james-by-the-coward-robert-ford",
-      "title": "The Assassination of Jesse James by the Coward Robert Ford",
-      "year": 2007,
-      "cinema": "Dendy Canberra",
-      "start": "2027-07-17T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "the-assassination-of-jesse-james-by-the-coward-robert-ford",
-      "title": "The Assassination of Jesse James by the Coward Robert Ford",
-      "year": 2007,
-      "cinema": "Dendy Canberra",
-      "start": "2027-07-19T00:00:00",
       "description": "",
       "ticket_url": "",
       "poster_url": ""
@@ -3596,7 +3566,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 318
+      "count": 315
     },
     {
       "cinema": "NFSA Arc Cinema",
