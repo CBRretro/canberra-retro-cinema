@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-27T22:18:27.308897+00:00",
+  "updated_at": "2026-12-28T06:24:27.655432+00:00",
   "sessions": [
-    {
-      "film_id": "muriel-s-wedding",
-      "title": "Muriel's Wedding",
-      "year": 1994,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-12-27T13:30:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/nfsa-restores-muriels-wedding-4774",
-      "poster_url": ""
-    },
     {
       "film_id": "wrong-side-of-the-road",
       "title": "Wrong Side of the Road",
@@ -3629,7 +3619,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 38,
+      "count": 37,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
