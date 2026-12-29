@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-28T22:29:07.622695+00:00",
+  "updated_at": "2026-12-29T07:05:44.301404+00:00",
   "sessions": [
-    {
-      "film_id": "wrong-side-of-the-road",
-      "title": "Wrong Side of the Road",
-      "year": 1981,
-      "cinema": "NFSA Arc Cinema",
-      "start": "2026-12-28T13:30:00",
-      "description": "",
-      "ticket_url": "https://www.nfsa.gov.au/whats-on/nfsa-restores-wrong-side-of-the-road-4775",
-      "poster_url": ""
-    },
     {
       "film_id": "floating-life",
       "title": "Floating Life",
@@ -2302,16 +2292,6 @@
       "poster_url": ""
     },
     {
-      "film_id": "2001-a-space-odyssey",
-      "title": "2001: A Space Odyssey",
-      "year": 1968,
-      "cinema": "Dendy Canberra",
-      "start": "2027-08-12T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
       "film_id": "no-country-for-old-men",
       "title": "No Country for Old Men",
       "year": 2007,
@@ -3586,7 +3566,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 318
+      "count": 317
     },
     {
       "cinema": "NFSA Arc Cinema",
@@ -3619,7 +3599,7 @@
     {
       "cinema": "NFSA Arc Cinema",
       "status": "provisional intermediary import",
-      "count": 37,
+      "count": 36,
       "detail": "Static test import; not yet an automated NFSA feed"
     },
     {
