@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:05:44.301404+00:00",
+  "updated_at": "2026-12-29T20:00:07.630135+00:00",
   "sessions": [
     {
       "film_id": "floating-life",
@@ -2292,6 +2292,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "2001-a-space-odyssey",
+      "title": "2001: A Space Odyssey",
+      "year": 1968,
+      "cinema": "Dendy Canberra",
+      "start": "2027-08-12T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "no-country-for-old-men",
       "title": "No Country for Old Men",
       "year": 2007,
@@ -3566,7 +3576,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 317
+      "count": 318
     },
     {
       "cinema": "NFSA Arc Cinema",
