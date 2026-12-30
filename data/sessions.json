@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:20:32.920169+00:00",
+  "updated_at": "2026-12-30T14:24:52.867587+00:00",
   "sessions": [
     {
       "film_id": "bran-nue-dae",
@@ -832,16 +832,6 @@
       "poster_url": ""
     },
     {
-      "film_id": "the-life-and-death-of-colonel-blimp",
-      "title": "The Life and Death of Colonel Blimp",
-      "year": 1943,
-      "cinema": "Dendy Canberra",
-      "start": "2027-03-05T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
       "film_id": "predator",
       "title": "Predator",
       "year": 1987,
@@ -862,31 +852,11 @@
       "poster_url": ""
     },
     {
-      "film_id": "the-life-and-death-of-colonel-blimp",
-      "title": "The Life and Death of Colonel Blimp",
-      "year": 1943,
-      "cinema": "Dendy Canberra",
-      "start": "2027-03-08T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
       "film_id": "predator",
       "title": "Predator",
       "year": 1987,
       "cinema": "Dendy Canberra",
       "start": "2027-03-08T00:00:00",
-      "description": "",
-      "ticket_url": "",
-      "poster_url": ""
-    },
-    {
-      "film_id": "the-life-and-death-of-colonel-blimp",
-      "title": "The Life and Death of Colonel Blimp",
-      "year": 1943,
-      "cinema": "Dendy Canberra",
-      "start": "2027-03-10T00:00:00",
       "description": "",
       "ticket_url": "",
       "poster_url": ""
@@ -3566,7 +3536,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 318
+      "count": 315
     },
     {
       "cinema": "NFSA Arc Cinema",
