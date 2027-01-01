@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:38:01.170830+00:00",
+  "updated_at": "2027-01-01T06:52:29.330017+00:00",
   "sessions": [
     {
       "film_id": "the-fall",
@@ -292,6 +292,16 @@
       "poster_url": ""
     },
     {
+      "film_id": "call-me-by-your-name",
+      "title": "Call Me By Your Name",
+      "year": 2017,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-28T00:00:00",
+      "description": "",
+      "ticket_url": "",
+      "poster_url": ""
+    },
+    {
       "film_id": "do-the-right-thing",
       "title": "Do the Right Thing",
       "year": 1989,
@@ -299,6 +309,16 @@
       "start": "2027-01-29T20:00:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/do-the-right-thing-saint-kwe-4793",
+      "poster_url": ""
+    },
+    {
+      "film_id": "call-me-by-your-name",
+      "title": "Call Me By Your Name",
+      "year": 2017,
+      "cinema": "Dendy Canberra",
+      "start": "2027-01-30T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -329,6 +349,16 @@
       "start": "2027-01-31T13:30:00",
       "description": "",
       "ticket_url": "https://www.nfsa.gov.au/whats-on/the-third-man-4795",
+      "poster_url": ""
+    },
+    {
+      "film_id": "call-me-by-your-name",
+      "title": "Call Me By Your Name",
+      "year": 2017,
+      "cinema": "Dendy Canberra",
+      "start": "2027-02-01T00:00:00",
+      "description": "",
+      "ticket_url": "",
       "poster_url": ""
     },
     {
@@ -3556,7 +3586,7 @@
     {
       "cinema": "Dendy Canberra",
       "status": "ok",
-      "count": 318
+      "count": 321
     },
     {
       "cinema": "NFSA Arc Cinema",
